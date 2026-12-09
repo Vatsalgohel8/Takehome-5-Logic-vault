@@ -1,0 +1,22 @@
+{
+  "capsules": [
+    {
+      "title": "My 4th Semester Goal",
+      "message": "Build one project on my own.",
+      "unlock_date": "2027-01-15",
+      "created_on": "2026-12-01"
+    },
+    {
+      "title": "Note to self",
+      "message": "Drink more water.",
+      "unlock_date": "2026-12-01",
+      "created_on": "2026-12-01"
+    },
+    {
+      "title": "Graduation Day",
+      "message": "Finish with a smile.",
+      "unlock_date": "2028-05-20",
+      "created_on": "2026-12-01"
+    }
+  ]
+}
